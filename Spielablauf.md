@@ -5,7 +5,7 @@ Um ein Spiel zu starten, musst du einfach nur `/start` eingeben. Wenn der Befehl
 
 Wenn du den Befehl ausgeführt hast, dauert es ein bisschen, bis alles eingerichtet wurde. Vor allem das kopieren der Map kann etwas dauern und auch zu Lags und Fehlern in der Serverkonsole führen. Das ist aber normal und auch auf unserem Testserver aufgetreten :D
 
-Wenn alles fertig geladen ist, kannst du im Chat auswählen, wie viele Spieler maximal in ein Team können, und ob der [Übungsmodus](Spielablauf#Übungsmodus) aktiviert ist. Mit einem Klick auf `[SPIEL STARTEN]` wird dann der letzte Rest initialisiert und das Spiel gestartet.
+Wenn alles fertig geladen ist, kannst du im Chat auswählen, wie viele Spieler maximal in ein Team können, und ob der [Übungsmodus](Spielablauf#Übungsmodus) aktiviert ist. Mit einem Klick auf _[SPIEL STARTEN]_ wird dann der letzte Rest initialisiert und das Spiel gestartet.
 
 ## Übungsmodus
 Wenn man ein Spiel mit nur einem Team spielt, wird das Spiel direkt nach dem Start beendet. Wenn man alleine zum Beispiel Speedbridging üben möchte, kann man den Übungsmodus anktivieren. Zum beenden muss man das Spiel dann aber [manuell stoppen](Spielablauf#spiel-stoppen).
