@@ -8,7 +8,7 @@ Wenn du den Befehl ausgeführt hast, dauert es ein bisschen, bis alles eingerich
 Wenn alles fertig geladen ist, kannst du im Chat auswählen, wie viele Spieler maximal in ein Team können, und ob der [Übungsmodus](Spielablauf#Übungsmodus) aktiviert ist. Mit einem Klick auf `[SPIEL STARTEN]` wird dann der letzte Rest initialisiert und das Spiel gestartet.
 
 ## Übungsmodus
-Wenn man ein Spiel mit nur einem Team spielt, wird das Spiel direkt nach dem Start beendet. Wenn man alleine zum Beispiel Speedbridging üben möchte, kann man den Übungsmodus anktivieren. Zum beenden muss man das Spiel dann aber [manuell stoppen]()
+Wenn man ein Spiel mit nur einem Team spielt, wird das Spiel direkt nach dem Start beendet. Wenn man alleine zum Beispiel Speedbridging üben möchte, kann man den Übungsmodus anktivieren. Zum beenden muss man das Spiel dann aber [manuell stoppen](Spielablauf#spiel-stoppen).
 
 ## Spiel stoppen
 Das Spiel beendet sich von alleine, sobald alle Teams bis auf eins eliminiert wurden. Wenn das Spiel aber vorzeitig abgebrochen werden soll oder der [Übungsmodus](Spielablauf#Übungsmodus) aktiviert ist, kannst du das Spiel mit `/stop` (`/trigger stop`, wenn der Befehl nicht gefunden wurde) stoppen.
