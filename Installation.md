@@ -2,7 +2,10 @@ In diesem Artikel wird erklärt, wie du auf einen vorhandenen Minecraft-Server V
 
 ## Vorraussetzungen
 Für diesen Artikel brauchst du einen installierten Minecraft-Server, am besten mit Paper für Minecraft 1.17.1.
-Wenn du nicht weißt, wie du ein Minecraft-Server installierst, kannst du hier nachschauen: [Minecraft-Server installieren](Minecraft-Server-installieren).
+<details>
+  <summary>Wie installiere ich einen Minecraft-Server?</summary>
+  Wenn du nicht weißt, wie du einen Minecraft-Server installierst, solltest du dir am besten einen mieten. Es gibt Anbieter, bei denen man Geld bezahlen muss, aber auch welche, die die Server kostenlos anbieten. Ein Beispiel wäre <a href="https://aternos.org/:de/">Aternos</a>. Bei der Auswahl solltest du darauf achten, dass man den Server selbst konfigurieren , eigene Welten hochladen und auch selbst aussuchen kann, welche Serversoftware benutzt wird. Wie du den Server benutzt, erfährst du bei dem jeweiligen Serveranbieter.
+</details>
 
 Außerdem musst du dir die ZIP-Datei der Map aus unseren [Releases](https://github.com/bennetrr/VanillaBedwars/releases) herunterladen (Die erste Datei in der Liste).
 
