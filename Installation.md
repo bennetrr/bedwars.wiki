@@ -26,8 +26,6 @@ Die Datei `commands.yml` kann benutzt werden, um eigene Commands festzulegen. Di
 ```yaml
   start:
   - trigger start
-  stop:
-  - trigger stop
   reload:
   - minecraft:reload
   s:
