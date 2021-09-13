@@ -5,7 +5,7 @@ Dieser Artikel beinhaltet eine Liste aller Items und genauere Details zu einigen
 - Wolle [Teamfarbe] (4 Eisen -> 32 Wolle)
 - Terracotta [Teamfarbe] (10 Eisen -> 16 Blöcke)
 - Endstone (4 Gold -> 16 Blöcke)
-- [Explosionsgeschütztes Glas]() (10 Eisen -> 4 Blöcke)
+- [Explosionsgeschütztes Glas](Items#explosionsgeschütztes-glas) (10 Eisen -> 4 Blöcke)
 - Leitern (4 Eisen -> 16 Stück)
 - Holzbretter (24 Eisen -> 18 Blöcke)
 - Obsidian (1 Emerald -> 2 Blöcke)
@@ -14,7 +14,7 @@ Dieser Artikel beinhaltet eine Liste aller Items und genauere Details zu einigen
 - Steinschwert (10 Eisen)
 - Eisenschwert (7 Gold)
 - Diaschwert (3 Emeralds)
-- [Knockback-Stick]() (5 Gold)
+- [Knockback-Stick](Items#knockback-stick) (5 Gold)
 - Eisenschwert (12 Gold)
 - Diarüstung (6 Emeralds)
 - Schild (20 Eisen)
@@ -36,12 +36,12 @@ Dieser Artikel beinhaltet eine Liste aller Items und genauere Details zu einigen
 
 ## Sonstiges
 - Goldener Apfel (3 Gold)
-- [Brücken-Ei]() (64 Eisen)
+- [Brücken-Ei](Items#brücken-ei) (64 Eisen)
 - Wassereimer (20 Eisen)
 - Lavaeimer (10 Gold)
 - Enderperlen (7 Emeralds)
 - TNT (8 Gold)
-- [Pop-Up-Turm]() (3 Gold)
+- [Pop-Up-Turm](Items#pop-up-turm) (3 Gold)
 
 ## Details
 ### Explosionsgeschütztes Glas
@@ -55,3 +55,7 @@ Das Brücken-Ei zieht beim Werfen eine Spur aus türkiser Wolle hinter sich her.
 
 ### Pop-Up-Turm
 Dieses Item baut einen kleinen Turm aus türkiser Wolle auf, wenn es hingeworfen wird.
+
+***
+
+> [< Vorherige Seite]() | [Nächste Seite >](Team-Upgrades)
