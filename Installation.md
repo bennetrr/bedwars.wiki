@@ -36,3 +36,7 @@ Die Datei `commands.yml` kann benutzt werden, um eigene Commands festzulegen. Di
 Als letztes musst du nur noch die Map auf den Server hochladen. Dazu musst du erstmal den `world`-Ordner vom Server löschen und dann den `VanillaBedwars`-Ordner aus der im Abschnitt "Vorraussetzungen" heruntergeladenen ZIP-Datei auf den Server kopieren.
 
 Jetzt ist der Server fertig zum spielen. Hier kannst du mehr über den Spielablauf erfahren: [Spielablauf](Spielablauf)
+
+***
+
+> [< Vorherige Seite](Home) > [Nächste Seite >](Bedienung)
