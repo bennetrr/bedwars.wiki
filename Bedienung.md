@@ -1,4 +1,4 @@
-In diesem Artikel findest du Informationen über den Spielablauf.
+In diesem Artikel findest du Informationen über die Bedienung des Spiels.
 
 ## Spiel starten
 Um ein Spiel zu starten, musst du einfach nur `/start` eingeben. Wenn der Befehl nicht gefunden wurde, kannst du versuchen, mit `/reload` das Datapack neu zu initialisieren. Wenn der Befehl dann immer noch nicht gefunden wurde, hast du wahrscheinlich die [Einrichtung der Commands](Installation#custom-commands) nicht richtig gemacht. Dann kannst du das gleiche auch mit `/trigger start` machen.
