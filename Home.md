@@ -3,7 +3,7 @@ Hier findest du alle Informationen zu den Spielmechaniken und zur Installation.
 
 ## Inhalt
 - [Installation](Installation)
-- [Spielablauf](Spielablauf)
+- [Bedienung](Bedienung)
 
 
 ***
