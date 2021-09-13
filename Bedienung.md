@@ -14,3 +14,7 @@ Wenn man ein Spiel mit nur einem Team spielt, wird das Spiel direkt nach dem Sta
 Das Spiel beendet sich von alleine, sobald alle Teams bis auf eins eliminiert wurden. Wenn das Spiel aber vorzeitig abgebrochen werden soll oder der [Übungsmodus](Spielablauf#Übungsmodus) aktiviert ist, kannst du das Spiel mit `/trigger stop` stoppen.
 
 WARNUNG: Mit `/stop` schaltest du den ganzen Server aus und beendest nicht nur das Spiel!
+
+***
+
+> [< Vorherige Seite](Installation) | [Nächste Seite >]()
