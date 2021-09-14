@@ -56,3 +56,7 @@ Die Fallen kosten alle einen Diamant. Alle Fallen zeigen eine Benachrichtigung, 
 - Gegenoffensive Falle: Geschwindigkeit 10, Sprungkraft 15
 - Aufdeckungsfalle: Glowing, entfernt Unsichtbarkeit
 - It's a trap!: Blindness I, Slowness II
+
+***
+
+> [< Vorherige Seite](Items) | [Nächste Seite >](Spawner)
