@@ -50,7 +50,7 @@ Dieses Glas geht bei Explosionen nicht kaputt. Betroffen ist nur türkises Glas,
 ### Knockback-Stick
 Dieser Stick ist mit Knockback II verzaubert, das heißt, er stößt den Spieler ca. 6 Blöcke zurück.
 
-### Brücken-Ein
+### Brücken-Ei
 Das Brücken-Ei zieht beim Werfen eine Spur aus türkiser Wolle hinter sich her. Es kann sein, dass dabei Lücken zwischen der Wolle entstehen.
 
 ### Pop-Up-Turm
@@ -58,4 +58,4 @@ Dieses Item baut einen kleinen Turm aus türkiser Wolle auf, wenn es hingeworfen
 
 ***
 
-> [< Vorherige Seite]() | [Nächste Seite >](Team-Upgrades)
+> [< Vorherige Seite]() | [Nächste Seite >](Upgrades)
