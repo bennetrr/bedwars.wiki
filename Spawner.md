@@ -58,4 +58,4 @@ Stufe | t | v
 
 ***
 
-> [< Vorherige Seite](upgrades) | [Nächste Seite >]()
+> [< Vorherige Seite](upgrades) | [Nächste Seite >](mithelfen)
