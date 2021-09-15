@@ -17,4 +17,4 @@ WARNUNG: Mit `/stop` schaltest du den ganzen Server aus und beendest nicht nur d
 
 ***
 
-> [< Vorherige Seite](Installation) | [Nächste Seite >](Items)
+> [< Vorherige Seite](Installation) | [Home](home) | [Nächste Seite >](Items)
