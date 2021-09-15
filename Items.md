@@ -58,4 +58,4 @@ Dieses Item baut einen kleinen Turm aus türkiser Wolle auf, wenn es hingeworfen
 
 ***
 
-> [< Vorherige Seite](Bedienung) | [Nächste Seite >](Upgrades)
+> [< Vorherige Seite](Bedienung) | [Home](home) | [Nächste Seite >](Upgrades)
