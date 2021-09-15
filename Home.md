@@ -2,7 +2,7 @@ Willkommen im VanillaBedwars-Wiki!
 Hier findest du alle Informationen zu den Spielmechaniken und zur Installation.
 
 ## Inhalt
-- [Allgemeine Informationen](https://github.com/bennetrr/VanillaBedwars/Readme.md)
+- [Allgemeine Informationen](https://github.com/bennetrr/VanillaBedwars/blob/main/README.md)
 - [Installation](Installation)
 - [Bedienung](Bedienung)
 - [Items](Items)
