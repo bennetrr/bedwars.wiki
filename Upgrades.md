@@ -59,4 +59,4 @@ Die Fallen kosten alle einen Diamant. Alle Fallen zeigen eine Benachrichtigung, 
 
 ***
 
-> [< Vorherige Seite](Items) | [Nächste Seite >](Spawner)
+> [< Vorherige Seite](Items) | [Home](home) | [Nächste Seite >](Spawner)
