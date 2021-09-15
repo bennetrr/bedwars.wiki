@@ -39,4 +39,4 @@ Jetzt ist der Server fertig zum spielen. Hier kannst du mehr über den Spielabla
 
 ***
 
-> [< Vorherige Seite](Home) | [Nächste Seite >](Bedienung)
+> [< Vorherige Seite](Home) | [Home](home) | [Nächste Seite >](Bedienung)
