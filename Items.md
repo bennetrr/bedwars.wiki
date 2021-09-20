@@ -47,7 +47,7 @@ Dieser Artikel beinhaltet eine Liste aller Items und genauere Details zu einigen
 ## Details
 ### Explosionsgeschütztes Glas
 _Dieses Glas geht bei Explosionen nicht kaputt. Betroffen ist nur türkises Glas, weil andere Arten in der Map verbaut wurden._
-Dieses Item ist aktuell noch nicht erhältlich, weil die Funktion nicht mit dem aktuellen TNT-System nicht funktioniert. Mehr zu dem TNT [hier](#tnt-und-fireballs).
+Dieses Item ist aktuell noch nicht erhältlich, weil das Ausnehmen von bestimmten Blöcken aus der Explosion nicht mit dem aktuellen TNT-System funktioniert. Mehr zu dem TNT [hier](#tnt-und-fireballs).
 
 ### Knockback-Stick
 Dieser Stick ist mit Knockback II verzaubert, das heißt, er stößt den Spieler ca. 6 Blöcke zurück.
