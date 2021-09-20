@@ -5,7 +5,7 @@ Dieser Artikel beinhaltet eine Liste aller Items und genauere Details zu einigen
 - Wolle [Teamfarbe] (4 Eisen -> 32 Wolle)
 - Terracotta [Teamfarbe] (10 Eisen -> 16 Blöcke)
 - Endstone (4 Gold -> 16 Blöcke)
-- [Explosionsgeschütztes Glas](Items#explosionsgeschütztes-glas) (10 Eisen -> 4 Blöcke)
+- _[Explosionsgeschütztes Glas](Items#explosionsgeschütztes-glas) (10 Eisen -> 4 Blöcke)_
 - Leitern (4 Eisen -> 16 Stück)
 - Holzbretter (24 Eisen -> 18 Blöcke)
 - Obsidian (1 Emerald -> 2 Blöcke)
@@ -46,7 +46,8 @@ Dieser Artikel beinhaltet eine Liste aller Items und genauere Details zu einigen
 
 ## Details
 ### Explosionsgeschütztes Glas
-Dieses Glas geht bei Explosionen nicht kaputt. Betroffen ist nur türkises Glas, weil andere Arten in der Map verbaut wurden.
+_Dieses Glas geht bei Explosionen nicht kaputt. Betroffen ist nur türkises Glas, weil andere Arten in der Map verbaut wurden._
+Dieses Item ist aktuell noch nicht erhältlich, weil die Funktion nicht mit dem aktuellen TNT-System nicht funktioniert. Mehr zu dem TNT [hier](#tnt-und-fireballs).
 
 ### Knockback-Stick
 Dieser Stick ist mit Knockback II verzaubert, das heißt, er stößt den Spieler ca. 6 Blöcke zurück.
