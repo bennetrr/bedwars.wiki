@@ -40,7 +40,8 @@ Dieser Artikel beinhaltet eine Liste aller Items und genauere Details zu einigen
 - Wassereimer (20 Eisen)
 - Lavaeimer (10 Gold)
 - Enderperlen (7 Emeralds)
-- TNT (8 Gold)
+- [TNT](#tnt-und-fireballs) (8 Gold)
+- [Fireball](#tnt-und-fireballs) (40 Eisen)
 - [Pop-Up-Turm](Items#pop-up-turm) (3 Gold)
 
 ## Details
@@ -55,6 +56,13 @@ Das Brücken-Ei zieht beim Werfen eine Spur aus türkiser Wolle hinter sich her.
 
 ### Pop-Up-Turm
 Dieses Item baut einen kleinen Turm aus türkiser Wolle auf, wenn es hingeworfen wird.
+
+### TNT und Fireballs
+Mit TNT und den Fireballs ist das so eine Sache. Das TNT soll eigentlich nur die Blöcke zerstören, die man auch als Spieler abbauen kann, damit man sich nicht einfach durch die Wand bauen kann. Das ganze ist aber nicht einfach so möglich, zumindest nicht in Vanilla Minecraft. Dazu müssten wir bei dem TNT die Blöcke so ersetzten, dass sich ein realistischer Krater ergibt. Wir haben aber keinen einfachen und zugleich nahezu realistischen Weg gefunden, das ganze umzusetzten. Deshalb gibt es TNT in normal, das alle Blöcke zerstört, aber, damit man nicht z.B. die Emeraldblöcke am Spawner abbaut und dadurch einen Vorteil hat, alle Items bei der Explosion löscht.
+
+Mit Fireballs ist es genau das gleiche. Diese sollen den Spieler einfach nach oben "launchen" und ein bisschen Schaden machen. Mit der Methode, die wir unds überlegt hatten, ist der Spieler aber sofort am Explosionsschaden gestorben. Deshalb auch da: Normale Fireballs, aber die Items werden gelöscht.
+
+Falls du eine Idee hast, wie man das ganze umsetzten kann, kannst du gerne [einen Funktionsvorschlag machen](https://github.com/bennetrr/VanillaBedwars/issues/new?assignees=bennetrr&labels=feature&template=feature_request.yaml). Dann werden wir deine Möglichkeit mal ausprobieren.
 
 ***
 
